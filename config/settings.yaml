@@ -1,0 +1,19 @@
+scoring:
+  max_checks: 20
+  history_window_days: 28
+  min_good_history_days: 28
+  eb_strength_days: 28.0
+  weekday_prior_days: 4.0
+  promo_prior_days: 5.0
+  min_promo_history_days: 5
+  gap_clip: [0.75, 1.25]
+  expected_rate_clip: [0.0, 10000.0]
+  peer_prior_count: 10.0
+  category_peer_weight: 0.5
+  min_sibling_peers: 5
+  peer_clip: [0.35, 1.75]
+quality:
+  min_current_coverage: 0.95
+  allow_derived_universe: false
+metrics:
+  quiet_day_multiplier_lt: 0.70

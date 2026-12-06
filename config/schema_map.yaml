@@ -1,0 +1,29 @@
+schema_version: 1
+business_timezone: Asia/Kolkata
+sources:
+  sales:
+    path: ../data/synthetic/daily_sales.csv
+    encoding: utf-8
+    date_format: '%Y-%m-%d'
+    columns: {date: date, store_id: store_id, sku_id: sku_id, units_sold: units_sold, promo_flag: promo_flag, unit_price: unit_price, gross_margin: gross_margin}
+  inventory:
+    path: ../data/synthetic/inventory.csv
+    date_format: '%Y-%m-%d'
+    columns: {date: date, store_id: store_id, sku_id: sku_id, on_hand_qty: on_hand_qty}
+  stores:
+    path: ../data/synthetic/stores.csv
+    columns: {store_id: store_id, store_name: store_name, region: region, tier: tier, timezone: timezone}
+  products:
+    path: ../data/synthetic/products.csv
+    columns: {sku_id: sku_id, sku_name: sku_name, category: category, unit_price: unit_price}
+  active_pairs:
+    path: ../data/synthetic/active_pairs.csv
+    columns: {store_id: store_id, sku_id: sku_id, active_from: active_from, active_to: active_to}
+optional:
+  promotion_calendar: null
+  labels: null
+boolean_map:
+  '1': true
+  '0': false
+  'true': true
+  'false': false
